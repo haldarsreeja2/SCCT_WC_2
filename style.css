@@ -1,0 +1,175 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    135deg,
+    #f6f3f8,
+    #edf0ff);
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.title{
+    margin-top:25px;
+    color:#5f66ff;
+    font-size:56px;
+    font-weight:700;
+}
+
+.stopwatch-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.circle{
+    position:relative;
+    width:320px;
+    height:320px;
+    margin-top:10px;
+}
+
+.progress-ring{
+    transform:rotate(-90deg);
+}
+
+.bg-circle{
+    fill:none;
+    stroke:#ececec;
+    stroke-width:6;
+}
+
+.progress{
+    fill:none;
+    stroke:url(#gradient);
+    stroke-width:6;
+    stroke-linecap:round;
+
+    stroke-dasharray:911;
+    stroke-dashoffset:911;
+
+    filter:drop-shadow(0 0 12px rgba(125,80,255,.4));
+}
+
+.time-box{
+    position:absolute;
+    inset:0;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+.time{
+    color:#2f3b6a;
+    font-weight:700;
+
+    display:flex;
+    align-items:flex-end;
+}
+
+#mainTime{
+    font-size:58px;
+}
+
+#ms{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.labels{
+    display:flex;
+    gap:22px;
+
+    margin-top:12px;
+
+    color:#8b8b8b;
+    font-size:14px;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+
+    padding:15px 22px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,.45);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.06);
+
+    font-size:24px;
+}
+
+#pauseBtn{
+    color:#ff5f8a;
+}
+
+.lap-section{
+    width:500px;
+
+    margin-top:35px;
+
+    background:
+    rgba(255,255,255,.25);
+
+    border-radius:18px;
+
+    padding:20px;
+}
+
+.lap-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:15px;
+}
+
+#clearBtn{
+    background:none;
+    box-shadow:none;
+    color:#6d73ff;
+    padding:0;
+}
+
+#laps{
+    list-style:none;
+    max-height:220px;
+    overflow-y:auto;
+}
+
+#laps li{
+    padding:10px;
+    margin-bottom:8px;
+
+    border-radius:12px;
+
+    background:
+    rgba(255,255,255,.45);
+
+    display:flex;
+    justify-content:space-between;
+}
